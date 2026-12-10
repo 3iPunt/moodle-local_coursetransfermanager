@@ -6,7 +6,7 @@
 <h1 align="center">Course Transfer Manager</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.2.3-informational" alt="Version">
+  <img src="https://img.shields.io/badge/version-2.2.4-informational" alt="Version">
   <a href="https://moodle.org"><img src="https://img.shields.io/badge/Moodle-4.5%20--%205.3-orange?logo=moodle" alt="Moodle"></a>
   <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/License-GPL--3.0-green" alt="License">
@@ -114,7 +114,7 @@ moment it happens.
 
 | Requirement | Version |
 |---|---|
-| Moodle | 4.5, 5.1 or 5.3 |
+| Moodle | 4.5 to 5.3 (4.5, 5.0, 5.1, 5.2 and 5.3) |
 | PHP | 8.1+ |
 | Other plugins | `local_coursetransfer` **2.2.1 or later in this platform** (2.2.3 recommended; the remote origin only needs its stable backend web services) |
 | Cron | Running on **both** platforms |
@@ -122,7 +122,7 @@ moment it happens.
 ## 🚀 Installation
 
 1. Copy the code into `local/coursetransfermanager/` (`public/local/…` on
-   Moodle 5.x).
+   Moodle 5.1 and later).
 2. Complete the installation from **Site administration › Notifications** (or
    `php admin/cli/upgrade.php --non-interactive`).
 3. Purge the caches (**Site administration › Development › Purge caches**).
@@ -195,7 +195,7 @@ npx grunt amd --root=local/coursetransfermanager
 
 ## 📄 License
 
-[GNU GPL v3 or later](https://www.gnu.org/copyleft/gpl.html) — 2026 [Tresipunt](https://tresipunt.com) (contacte@tresipunt.com)
+[GNU GPL v3 or later](LICENSE) — 2026 [Tresipunt](https://tresipunt.com) (contacte@tresipunt.com)
 
 ---
 

@@ -25,11 +25,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_coursetransfermanager';
-$plugin->version = 2026112401;
+$plugin->version = 2026120900;
 $plugin->requires = 2024100700;
 $plugin->supported = [405, 503];
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '2.2.3';
+$plugin->release = '2.2.4';
 $plugin->dependencies = [
     // HARD dependency on CourseTransfer 2.2.1 on THIS platform (2.2.2 recommended): the deletion locks
     // rely on its complete transfers and its restore manifest. The ORIGIN should run 2.2.1 or later too:

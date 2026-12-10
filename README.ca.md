@@ -6,7 +6,7 @@
 <h1 align="center">Gestor de transferències de cursos</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.2.3-informational" alt="Versió">
+  <img src="https://img.shields.io/badge/version-2.2.4-informational" alt="Versió">
   <a href="https://moodle.org"><img src="https://img.shields.io/badge/Moodle-4.5%20--%205.3-orange?logo=moodle" alt="Moodle"></a>
   <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/License-GPL--3.0-green" alt="Llicència">
@@ -114,7 +114,7 @@ fins al moment en què passa.
 
 | Requisit | Versió |
 |---|---|
-| Moodle | 4.5, 5.1 o 5.3 |
+| Moodle | 4.5 a 5.3 (4.5, 5.0, 5.1, 5.2 i 5.3) |
 | PHP | 8.1+ |
 | Altres connectors | `local_coursetransfer` **2.2.1 o superior en aquesta plataforma** (es recomana 2.2.3; la plataforma d'origen remota només necessita els seus serveis web de backend estables) |
 | Cron | En marxa a **les dues** plataformes |
@@ -122,7 +122,7 @@ fins al moment en què passa.
 ## 🚀 Instal·lació
 
 1. Copiar el codi a `local/coursetransfermanager/` (`public/local/…` a
-   Moodle 5.x).
+   Moodle 5.1 o posterior).
 2. Completar la instal·lació des d'**Administració del lloc › Notificacions**
    (o `php admin/cli/upgrade.php --non-interactive`).
 3. Purgar les memòries cau (**Administració del lloc › Desenvolupament ›
@@ -204,7 +204,7 @@ npx grunt amd --root=local/coursetransfermanager
 
 ## 📄 Llicència
 
-[GNU GPL v3 o posterior](https://www.gnu.org/copyleft/gpl.html) — 2026 [Tresipunt](https://tresipunt.com) (contacte@tresipunt.com)
+[GNU GPL v3 o posterior](LICENSE) — 2026 [Tresipunt](https://tresipunt.com) (contacte@tresipunt.com)
 
 ---
 

@@ -2,6 +2,24 @@
 
 All notable changes to this plugin. Versions follow [semantic versioning](https://semver.org).
 
+## 2.2.4 — 2026-12-09 (`2026120900`)
+
+Packaging release for the Moodle Marketplace. Supported: Moodle 4.5 to 5.3 (4.5, 5.0, 5.1, 5.2 and 5.3).
+Requires **Course Transfer 2.2.1** (`local_coursetransfer` ≥ `2026112002`) on this platform; **2.2.3 is
+recommended**.
+
+### Added
+
+- `LICENSE` file with the full text of the GNU GPL v3.
+
+### Changed
+
+- The README states the supported Moodle versions as 4.5 to 5.3, as declared in `version.php`, and the
+  `public/local/` path from Moodle 5.1 on.
+- Continuous integration also runs on Moodle 5.0 and 5.2.
+
+No changes to code, settings, strings, permissions or the database.
+
 ## 2.2.3 — 2026-11-25 (`2026112401`)
 
 Maintenance release. Supported: Moodle 4.5, 5.1 and 5.3. Requires **Course Transfer 2.2.1**
